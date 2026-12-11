@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "lynx-devtool": {
+      "source": "lynx-community/skills",
+      "sourceType": "github",
+      "skillPath": "skills/lynx-devtool/SKILL.md",
+      "computedHash": "e68a8547437dd8dcd24eb7671cea5e39df7fdd6bde9fdadb772e22ca02b1bb8c"
+    }
+  }
+}
